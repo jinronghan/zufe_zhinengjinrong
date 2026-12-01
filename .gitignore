@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+data/
+
+# Node
+node_modules/
+dist/
+
+# 本地文件
+*.log
+.DS_Store
